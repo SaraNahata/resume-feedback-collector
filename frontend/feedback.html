@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback</title>
+    <link rel="stylesheet" href="feed.css">
+</head>
+<body>
+    <div class="container">
+    <div class="pdf-box">
+        <iframe id="resumeViewer" 
+         type="application/pdf"></iframe>
+    </div>
+    
+    <div class="feedback-box">
+    <div class="rating-box">
+        <h2 style="color:white; padding:0;">Rate this Resume</h2>
+    <div class="stars">
+        <span data-value="1">★</span>
+        <span data-value="2">★</span>
+        <span data-value="3">★</span>
+        <span data-value="4">★</span>
+        <span data-value="5">★</span>
+    </div>
+    <p id="rating" style="color: yellow;">Tap on the star to Rate</p>
+    </div>
+
+    
+    
+    <div class="comment-box">
+        <h2>Your Feedback / Suggestions</h2>
+        <textarea id="comment"placeholder="Enter feedback/improvements/suggestions (please be brutal)"></textarea>
+        <button id="upload-button">Upload feedback</button>
+    </div>
+    
+    </div>
+    </div>
+
+    <script src="feedback.js"></script>
+</body>
+</html>

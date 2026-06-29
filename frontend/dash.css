@@ -1,0 +1,83 @@
+.dashboard-wrapper {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.dash-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.cards {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 30px;
+}
+
+.card {
+  flex: 1;
+  background: rgba(255,255,255,0.07);
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 16px;
+  padding: 20px;
+  text-align: center;
+}
+
+.card span {
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.card p {
+  opacity: 0.6;
+  font-size: 0.85rem;
+  margin-top: 6px;
+}
+
+.breakdown, .feedback-list {
+  background: rgba(255,255,255,0.07);
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.bar-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 8px 0;
+}
+
+.bar-track {
+  flex: 1;
+  background: rgba(255,255,255,0.1);
+  border-radius: 999px;
+  height: 10px;
+}
+
+.bar-fill {
+  background: linear-gradient(135deg, #f59e0b, #ef4444);
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.4s ease;
+}
+
+.feedback-card {
+  background: rgba(255,255,255,0.05);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+}
+
+.feedback-top {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.feedback-date {
+  opacity: 0.5;
+  font-size: 0.85rem;
+}

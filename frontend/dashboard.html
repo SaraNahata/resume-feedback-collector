@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="dash.css" />
+</head>
+<body>
+
+  <div class="dashboard-wrapper">
+
+    <!-- Header -->
+    <div class="dash-header">
+      <h1>📊 Feedback Dashboard</h1>
+      <p id="resumeName">Loading...</p>
+    </div>
+
+    <!-- Summary Cards -->
+    <div class="cards">
+      <div class="card">
+        <span id="totalResponses">0</span>
+        <p>Total Responses</p>
+      </div>
+      <div class="card">
+        <span id="avgRating">0</span>
+        <p>Average Rating</p>
+      </div>
+      <div class="card">
+        <span id="uploadDate">—</span>
+        <p>Uploaded On</p>
+      </div>
+    </div>
+
+    <!-- Rating Breakdown -->
+    <div class="breakdown">
+      <h2>Rating Breakdown</h2>
+      <div id="ratingBars"></div>
+    </div>
+
+    <!-- Feedback List -->
+    <div class="feedback-list">
+      <h2>All Feedback</h2>
+      <div id="feedbackItems"></div>
+    </div>
+
+  </div>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>

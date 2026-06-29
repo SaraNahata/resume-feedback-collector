@@ -1,0 +1,122 @@
+.hero {
+  background: linear-gradient(135deg, #c4cd84, #8bb8ad);
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 12px;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  /*opacity: 0.9;*/
+  margin-bottom: 20px;
+}
+
+.badge {
+  display: inline-block;
+  background: rgba(255,255,255,0.2);
+  border: 1px solid rgba(255,255,255,0.4);
+  padding: 17px 25px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  margin: 4px;
+}
+
+/*.container{
+    background: linear-gradient(100deg, rgb(94, 110, 151), rgb(184, 124, 214)) ;
+    color: white;
+  text-align: center;
+  padding: 60px 20px;
+}*/
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: #0f0f0f;
+  color: white;
+}
+
+.container {
+  background: rgba(255, 255, 255, 0.07);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  padding: 40px;
+  max-width: 480px;
+  margin: 60px auto;
+  text-align: center;
+}
+
+.container h1 {
+  font-size: 1.6rem;
+  margin-bottom: 8px;
+}
+
+.container p {
+  opacity: 0.75;
+  margin-bottom: 24px;
+  font-size: 0.95rem;
+}
+
+input[type="file"] {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 16px;
+  background: rgba(255,255,255,0.08);
+  border: 1px dashed rgba(255,255,255,0.3);
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #905757, #8b641c);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+.hidden {
+  display: none;
+}
+
+#result {
+  margin-top: 20px;
+  padding: 16px;
+  background: rgba(255,255,255,0.08);
+  border-radius: 10px;
+  color: white;
+}
+
+#result a {
+  color: #d5fa8b;
+  word-break: break-all;
+  display: block;
+  margin-top: 6px;
+}
+
+
+#shareLink {
+  color: #8a849e;
+  word-break: break-all;
+}

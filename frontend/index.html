@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RESUME FEEDBACK</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <section class="hero">
+  <h1>Get (<i>brutally</i>) Honest Feedback on Your Resume </h1>
+  <p>Upload once. Share a link. Let anyone review your resume — <strong>anonymously.</strong></p>
+  <span class="badge">No sign-up needed</span>
+  <span class="badge">100% Anonymous</span>
+  <span class="badge">Instant Sharing</span>
+   </section>
+ 
+    <form id="uploadForm" class="container">
+        <!-- <h1>Resume Feedback</h1> -->
+        <p style="margin-bottom: 0;">Upload your Resume and get a shareable feedback link!</p>
+        <p style="margin-top: 2px;">All reviews in your dashboard link!</p>
+
+        <input type="file" id="resumeInput" accept=".pdf" />
+        <button type="submit" id="upload-btn">Upload and Get Link</button>
+
+        <div id="result" class="hidden">
+        </div>
+    </form>
+    <script src="upload.js"></script>
+</body>
+</html>
