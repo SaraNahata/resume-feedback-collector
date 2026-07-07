@@ -45,7 +45,7 @@ form.addEventListener('submit', async (e) => {
     console.log(resultDiv);
 
     resultDiv.innerHTML = `
-      <h3>Links Generated 🎉</h3>
+      <h3>Links Generated </h3>
 
       <p>Feedback Link:</p>
       <a href="${feedbackLink}" target="_blank">

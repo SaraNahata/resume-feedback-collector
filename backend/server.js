@@ -13,7 +13,12 @@ app.use(express.json());
 app.use(express.static(path.join(__dirname, '../frontend')));
 app.use('/uploads', express.static(path.join(__dirname, 'uploads')));
 
-app.get('/', (req, res) => res.send('Server is running!'));
+// to serve frontend 
+app.get('/', (req, res) => {
+    res.sendFile(path.join(__dirname, '../frontend/index.html'));
+});
+
+//app.get('/', (req, res) => res.send('Server is running!'));
 const resumeRoutes = require('./routes/resumeRoutes');
 const feedbackRoutes = require('./routes/feedbackRoutes');
 
